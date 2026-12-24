@@ -5,6 +5,7 @@ export function stylelint(): Config {
         extends: ['stylelint-config-standard', 'stylelint-config-standard-scss', '@stylistic/stylelint-config'],
         plugins: ['stylelint-scss', '@stylistic/stylelint-plugin'],
         rules: {
+            '@stylistic/scss/string-quotes': 'single',
             '@stylistic/string-quotes': 'single',
             'comment-empty-line-before': 'always',
             'rule-empty-line-before': ['always', { except: ['after-single-line-comment'] }],

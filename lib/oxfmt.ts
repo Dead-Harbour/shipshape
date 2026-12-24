@@ -3,7 +3,7 @@ import { defineConfig } from 'oxfmt';
 export default function oxfmtConfig() {
     return defineConfig({
         arrowParens: 'always',
-        ignorePatterns: ['dist', 'node_modules', '*.css', '*.scss'],
+        ignorePatterns: ['dist', 'node_modules', '*.css'],
         jsxSingleQuote: true,
         overrides: [
             {
@@ -14,7 +14,7 @@ export default function oxfmtConfig() {
                 }
             },
             {
-                files: ['*.scss'],
+                files: ['**/*.scss'],
                 options: {
                     singleQuote: true,
                     tabWidth: 2
