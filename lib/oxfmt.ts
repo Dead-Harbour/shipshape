@@ -9,7 +9,8 @@ export default function oxfmtConfig() {
             {
                 files: ['*.yml'],
                 options: {
-                    tabWidth: 2
+                    singleQuote: false,
+                    tabWidth: 4
                 }
             }
         ],
