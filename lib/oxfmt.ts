@@ -12,6 +12,13 @@ export default function oxfmtConfig() {
                     singleQuote: false,
                     tabWidth: 4
                 }
+            },
+            {
+                files: ['*.scss'],
+                options: {
+                    singleQuote: true,
+                    tabWidth: 2
+                }
             }
         ],
         printWidth: 256,
