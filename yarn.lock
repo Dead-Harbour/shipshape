@@ -763,8 +763,8 @@ __metadata:
   linkType: hard
 
 "@stylistic/stylelint-plugin@npm:^6.0.0, @stylistic/stylelint-plugin@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "@stylistic/stylelint-plugin@npm:6.1.0"
+  version: 6.1.1
+  resolution: "@stylistic/stylelint-plugin@npm:6.1.1"
   dependencies:
     "@csstools/css-parser-algorithms": "npm:^4.0.3"
     "@csstools/css-tokenizer": "npm:^4.0.3"
@@ -775,7 +775,7 @@ __metadata:
     style-search: "npm:^0.1.0"
   peerDependencies:
     stylelint: ^18.1.0
-  checksum: 10c0/0661297b127dd7e71ec393b52b754fee3bacbe0e8c129aa3183948a1d00ceabefec8b32d94745aab5756d8c9f06f501d258a3b9461155a4e6eb963d384d0b812
+  checksum: 10c0/bcc8e2f7ae706184785a3481b27e912db03c296dc16f385129d09f87436df10180367af3bc7d4688ca47565ea68dc765dd096fc6cb68625f01371ca4ba36904f
   languageName: node
   linkType: hard
 
